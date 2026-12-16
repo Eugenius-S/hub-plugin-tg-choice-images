@@ -1,9 +1,11 @@
 {
   "name": "tg-choice-images",
-  "icon": "icon.png",
+  "icon": "icon.svg",
+  "iconColor": 2,
+  "iconSource": "icons8:forma-regular-filled/NPlMaXnCzED3",
   "description": "Pick a picture from your phone: a question with pictures to choose from goes to Telegram as an album, the pictures as a reply to the question card, with a button for each one under them.",
   "why": "Pick an icon or a picture variant from your phone without opening the hub page",
-  "version": "0.3.1",
+  "version": "0.3.2",
   "i18n": {"ru": {"description": "Выбирайте картинку с телефона: вопрос с картинками на выбор приходит в Telegram альбомом, картинки ответом на карточку вопроса, а под ними кнопка на каждую.", "why": "Выбрать иконку или вариант картинки с телефона, не открывая страницу хаба"}},
   "hub": "^1.15",
   "run": ["python3", "main.py"]
